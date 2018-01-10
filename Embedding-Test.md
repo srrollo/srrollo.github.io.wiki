@@ -3,7 +3,7 @@
 ### Images
 
 #### Local - Works on Pages and Wiki
-<img src="ER-Schema.png" alt="ClassDB ER Schema" class="inline" style="height:50%;width:25%"/>
+![ER Schema](ER-Schema.png){:height="50%" width="50%"}
 
 #### Remote (Google Drive) - Embedding from Google Drive doesn't work
 <img src="https://lh6.googleusercontent.com/-uHD4lAOajAT--bV2hL7h0ZcwtO_bRjazbFZ7OQSerlZRk89ovkSjQiKvelvr7ERwP-2NRqZWcy91qeNjziy=w2560-h968" alt="ClassDB ER Schema" class="inline"/>
